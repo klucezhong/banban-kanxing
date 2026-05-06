@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# Logs
+logs/
+*.log
+
+# 草稿文件（生成内容不上传）
+文章草稿/*.md
+文章草稿/*.jpg
+文章草稿/*.html
+文章草稿/*.mp3
+
+# 封面图
+封面*.jpg
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# 私有配置
+config.json
+cookies.json
+*.local
+
+# Wechat article publisher skill
+skills/
